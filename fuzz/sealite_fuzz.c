@@ -82,7 +82,8 @@ static void run_statement(sqlite3_stmt *stmt, const uint8_t *kinds, const uint8_
             sqlite3_bind_null(stmt, i);
             break;
         case 1:
-            sqlite3_bind_int64(stmt, i, (sqlite3_int64) lengths[p] * 0x0101010101010101LL);
+            /* Unsigned: 0xFF * 0x0101... does not fit in a signed 64-bit value. */
+            sqlite3_bind_int64(stmt, i, (sqlite3_int64) (lengths[p] * 0x0101010101010101ULL));
             break;
         case 2:
             sqlite3_bind_blob(stmt, i, values[p], lengths[p], SQLITE_TRANSIENT);
