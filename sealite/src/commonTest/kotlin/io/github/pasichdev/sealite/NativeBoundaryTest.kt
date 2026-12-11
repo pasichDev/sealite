@@ -98,7 +98,7 @@ class NativeBoundaryTest {
 
     @Test
     fun aColumnNameOutsideTheBmpSurvives() = withRawDb { db ->
-        db.prepare("SELECT 1 AS \"x😀y\", 2 AS \"é\"").use {
+        db.prepare("""SELECT 1 AS "x😀y", 2 AS "é"""").use {
             assertEquals("x😀y", it.getColumnName(0))
             assertEquals("é", it.getColumnName(1))
         }
