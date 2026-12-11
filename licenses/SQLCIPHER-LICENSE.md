@@ -1,4 +1,4 @@
-SQLCipher Community Edition 4.20.0 (includes SQLite 3.54.1, public domain)
+SQLCipher Community Edition 4.21.0 (includes SQLite 3.54.1, public domain)
 https://github.com/sqlcipher/sqlcipher
 
 SQLCipher is a trademark of Zetetic LLC. Sealite is not affiliated with or endorsed by Zetetic.

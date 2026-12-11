@@ -1,4 +1,4 @@
-SQLite 3.54.1 (as bundled in SQLCipher Community Edition 4.20.0)
+SQLite 3.54.1 (as bundled in SQLCipher Community Edition 4.21.0)
 https://www.sqlite.org/copyright.html
 
 The author disclaims copyright to this source code. In place of a legal notice, here is a blessing:

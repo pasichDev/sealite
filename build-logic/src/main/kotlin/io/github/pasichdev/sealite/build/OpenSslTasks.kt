@@ -76,7 +76,7 @@ abstract class FetchOpenSslTask
     constructor(
         private val exec: ExecOperations,
     ) : DefaultTask() {
-        /** `3.5.9`. */
+        /** `3.5.10`. */
         @get:Input abstract val version: Property<String>
 
         @get:Input abstract val sha256: Property<String>

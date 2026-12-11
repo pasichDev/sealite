@@ -16,10 +16,10 @@ plugins {
     id("sealite.kmp-library")
 }
 
-// SQLCipher Community v4.20.0 (stable, 2026-10-27; tag commit 355d4db92d3404e71faa8088d071a71d767807f4,
+// SQLCipher Community v4.21.0 (stable, 2026-12-01; tag commit 367f8d64f4252a7c1dd478a56ebe4b31c66b1867,
 // SQLite 3.54.1). The tarball sha256 pins the exact bytes that get built.
-val sqlcipherVersion = "4.20.0"
-val sqlcipherSha256 = "38705f51b61ac0636a5fd064f9a77fafabc7227b2aa2513f1b14c8bb1102affc"
+val sqlcipherVersion = "4.21.0"
+val sqlcipherSha256 = "d5dbdde14020dcfaf30467b76481d3ea69abfd587197ada3faa56da85749895e"
 
 val nativeBuild = layout.buildDirectory.dir("native")
 val glueSourceDir = layout.projectDirectory.dir("src/native/jni")
