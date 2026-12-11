@@ -12,7 +12,7 @@ class VersionsAndroidTest {
     fun androidLinksOpenSsl359() {
         val v = Sealite.versions
         assertEquals("openssl", v.cryptoProvider.lowercase(), v.toString())
-        assertTrue(v.cryptoProviderVersion.contains("3.5.9"), "provider version was: ${v.cryptoProviderVersion}")
+        assertTrue(v.cryptoProviderVersion.contains("3.5.10"), "provider version was: ${v.cryptoProviderVersion}")
         assertTrue(v.sqlcipher.isNotEmpty())
     }
 }

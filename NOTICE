@@ -9,12 +9,12 @@ and is used here only to describe file-format compatibility.
 The binary distributions of Sealite contain the following third-party components.
 
 --------------------------------------------------------------------------------------------------
-SQLCipher Community Edition 4.20.0
+SQLCipher Community Edition 4.21.0
   Copyright (c) 2025, ZETETIC LLC
   License: BSD-3-Clause. Full text: licenses/SQLCIPHER-LICENSE.md
   https://github.com/sqlcipher/sqlcipher
 
-SQLite 3.54.1 (part of SQLCipher 4.20.0)
+SQLite 3.54.1 (part of SQLCipher 4.21.0)
   License: public domain. Notice: licenses/SQLITE-LICENSE.txt
   https://www.sqlite.org/
 

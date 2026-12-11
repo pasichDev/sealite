@@ -21,8 +21,8 @@ class SealiteCrossPlugin : Plugin<Project> {
         check(tasks.names.contains("fetchSqlCipher") && tasks.names.contains("generateRenameHeader")) {
             "sealite.cross-natives needs sealite.native (fetchSqlCipher, generateRenameHeader): apply it first."
         }
-        val osslVersion = "3.5.9"
-        val osslSha256 = "603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a"
+        val osslVersion = "3.5.10"
+        val osslSha256 = "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
         // Primary key of "OpenSSL <openssl@openssl.org>"; it signs the 3.x release tarballs.
         val osslSigningKey = "B146647E45A7B33947AB226B2A2C87D161692D40"
 

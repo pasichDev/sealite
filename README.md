@@ -407,7 +407,9 @@ hidden visibility.
 
 | Sealite | SQLCipher | SQLite | OpenSSL (Windows, Linux, Android) | Apple |
 |---|---|---|---|---|
-| 1.0.0 | 4.20.0 Community | 3.54.1 | 3.5.x | CommonCrypto |
+| 1.0.0 | 4.20.0 Community | 3.54.1 | 3.5.9 | CommonCrypto |
+| 1.0.1 | 4.20.0 Community | 3.54.1 | 3.5.9 | CommonCrypto |
+| 1.0.2 | 4.21.0 Community | 3.54.1 | 3.5.10 | CommonCrypto |
 
 A SQLCipher or OpenSSL security release is followed by a patch release of Sealite.
 

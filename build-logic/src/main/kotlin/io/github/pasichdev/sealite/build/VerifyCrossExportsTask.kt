@@ -24,7 +24,7 @@ import javax.inject.Inject
 /**
  * Reads the built library with `llvm-nm` (ELF) or `llvm-objdump` (PE): only `JNI_OnLoad`,
  * `JNI_OnUnload` and `Java_*` may be exported, no `sqlite3_*` / `sqlcipher_*` may be imported or
- * left undefined, and [requiredString] (e.g. `OpenSSL 3.5.9`) must be present, which proves the
+ * left undefined, and [requiredString] (e.g. `OpenSSL 3.5.10`) must be present, which proves the
  * static libcrypto is inside. The libraries it loads (ELF `NEEDED`, PE DLL imports) must all be on a
  * per-platform allowlist. The listing is written to [report].
  */
