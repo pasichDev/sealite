@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/pasichDev/sealite/compare/v1.0.1...v1.0.2) (2026-12-11)
+
+
+### Fixed
+
+* **deps:** bundle SQLCipher 4.21.0 and OpenSSL 3.5.10 ([#39](https://github.com/pasichDev/sealite/issues/39)) ([c8ec9e5](https://github.com/pasichDev/sealite/commit/c8ec9e50d0e59186287ab6a5af3211c6ba4cb349))
+
 ## [1.0.1](https://github.com/pasichDev/sealite/compare/v1.0.0...v1.0.1) (2026-11-10)
 
 
