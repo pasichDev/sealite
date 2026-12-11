@@ -49,7 +49,7 @@ private fun report(label: String, elapsedMillis: Long) {
     out.append("--- java threads\n")
     for ((thread, frames) in Thread.getAllStackTraces()) {
         if (thread.name.endsWith("Daemon") || thread.name == "stall-watchdog") continue
-        out.append("\"${thread.name}\" tid=${thread.id} ${thread.state}\n")
+        out.append("\"${thread.name}\" tid=${thread.id} ${thread.state}").append('\n')
         frames.forEach { out.append("    at $it\n") }
     }
     out.append("--- kernel view of each thread (tid comm state utime stime wchan syscall)\n")
