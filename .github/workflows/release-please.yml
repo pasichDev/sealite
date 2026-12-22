@@ -26,7 +26,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: audit
       - name: The release token is configured
@@ -37,7 +37,7 @@ jobs:
             echo "::error title=RELEASE_PLEASE_TOKEN is missing::Add the repository secret RELEASE_PLEASE_TOKEN (a fine-grained personal access token for this repository with Contents, Pull requests and Workflows write). Without it the release PR gets no CI and the tag does not start release.yml."
             exit 1
           fi
-      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+      - uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5.0.3
         with:
           token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
           target-branch: main
